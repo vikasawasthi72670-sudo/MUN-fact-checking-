@@ -4,6 +4,9 @@ from google.genai import types
 import datetime
 import csv
 import os
+from dotenv import load_dotenv
+
+load_dotenv()  
 
 # ==========================================
 # APP CONFIGURATION
