@@ -5,7 +5,7 @@ from google import genai
 from sentence_transformers import SentenceTransformer
 
 # ==========================================
-# ⚙️ APP CONFIGURATION
+# APP CONFIGURATION
 # ==========================================
 API_KEY = "AIzaSyAUvy95grTxS6rAkz3etMvoqoUV6uGlZio"  # Add your Gemini API key here
 JSON_DATABASE_PATH = "economy_claims.json"
@@ -14,7 +14,7 @@ st.set_page_config(page_title="Viral Claim Radar", page_icon="📡")
 
 
 # ==========================================
-# 🧠 SMART CACHING (Loads models only once)
+# SMART CACHING
 # ==========================================
 @st.cache_resource
 def load_ai_models():
@@ -44,7 +44,7 @@ client, embed_model = load_ai_models()
 corpus_data, faiss_index = load_database(embed_model)
 
 # ==========================================
-# 🖥️ THE USER INTERFACE
+# THE USER INTERFACE
 # ==========================================
 st.title("📡 Viral Claim Radar")
 st.markdown("**AI-Powered Fact-Checking for Social Media Feeds**")

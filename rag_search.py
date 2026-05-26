@@ -26,9 +26,9 @@ index.add(claim_vectors) # Put all our math vectors inside it
 
 print("\nSystem Ready! Let's test it.\n")
 
-# --- UPDATED CLAIM ---
+#  UPDATED CLAIM
 user_clean_claim = "Did American workers get a 500 dollar wage increase in 2025?"
-# ---------------------
+# -
 
 print(f"User is searching for: '{user_clean_claim}'\n")
 
@@ -44,9 +44,9 @@ best_match_index = indices[0][0]
 best_match_data = corpus_data[best_match_index]
 similarity_score = distances[0][0]
 
-print("--- 🎯 SEARCH RESULTS ---")
+print("-SEARCH RESULTS")
 
-# --- THE PRODUCTION THRESHOLD LOGIC ---
+#  THE PRODUCTION THRESHOLD LOGIC
 # In FAISS L2 distance, closer to 0.0 is perfect. Above 0.8 is usually a bad match.
 if similarity_score > 0.8:
     print("Verdict:      UNCERTAIN (No close match found in database)")

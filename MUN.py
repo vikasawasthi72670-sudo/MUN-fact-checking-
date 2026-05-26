@@ -6,7 +6,7 @@ import csv
 import os
 
 # ==========================================
-# ⚙️ APP CONFIGURATION
+# APP CONFIGURATION
 # ==========================================
 API_KEY = os.environ.get("GEMINI_API_KEY")
 
@@ -14,7 +14,7 @@ if not API_KEY:
     st.error("API Key is missing! Please check your .env file.")
     st.stop()
 
-# 2. Yeh dono lines waisi ki waisi rahengi!
+
 LOG_FILE = "system_audit_logs.csv"
 st.set_page_config(page_title="Live OSINT Radar", page_icon="🏛️", layout="centered")
 
@@ -36,7 +36,7 @@ def write_secure_log(claim, status):
 
 
 # ==========================================
-# 🖥️ THE USER INTERFACE
+# THE USER INTERFACE
 # ==========================================
 st.title("🏛️ Live OSINT Radar: Lok Sabha Edition")
 st.markdown("**Real-Time Fact-Checking with Direct Official Links (No 404 Redirects)**")

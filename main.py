@@ -4,7 +4,7 @@ from google import genai
 from sentence_transformers import SentenceTransformer
 
 # ==========================================
-# ⚙️ CONFIGURATION & SETUP
+#  CONFIGURATION & SETUP
 # ==========================================
 API_KEY = "AIzaSyAUvy95grTxS6rAkz3etMvoqoUV6uGlZio"  # Replace with your actual Gemini API Key
 JSON_DATABASE_PATH = "economy_claims.json"
@@ -38,7 +38,7 @@ print("=" * 50)
 
 
 # ==========================================
-# 🚀 THE PIPELINE FUNCTION
+# THE PIPELINE FUNCTION
 # ==========================================
 def verify_social_post(raw_post):
     print(f"📥 RAW INPUT: {raw_post}")
@@ -58,7 +58,7 @@ def verify_social_post(raw_post):
     clean_claim = response.text.strip()
     print(f"✂️ CLEAN CLAIM: {clean_claim}")
 
-    # --- STEP 2: RAG SEARCH (FAISS) ---
+    # - STEP 2: RAG SEARCH (FAISS)
     print("\n🔍 Searching offline database...")
     query_vector = embed_model.encode([clean_claim])
     distances, indices = faiss_index.search(query_vector, 1)
@@ -67,7 +67,7 @@ def verify_social_post(raw_post):
     best_match_data = corpus_data[best_match_index]
     similarity_score = distances[0][0]
 
-    # --- STEP 3: FINAL OUTPUT (Threshold Logic) ---
+    # -STEP 3: FINAL OUTPUT (Threshold Logic)
     print("\n" + "=" * 50)
     print(" 🛡️ FINAL VERIFICATION REPORT 🛡️")
     print("=" * 50)
@@ -88,7 +88,7 @@ def verify_social_post(raw_post):
 
 
 # ==========================================
-# 🧪 TEST IT OUT
+# TEST IT OUT
 # ==========================================
 
 # Test Case 1: A crazy emotional tweet with a true fact hiding inside
