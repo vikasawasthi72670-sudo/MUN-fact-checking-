@@ -1,0 +1,182 @@
+[
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cConsumer confidence is way up.\"",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2026/may/06/donald-trump/consumer-confidence-sentiment-spending-second-term/"
+    },
+    {
+        "speaker": "Democratic National Committee",
+        "original_claim": "President Donald Trump's proposed 2027 military budget would be \"the largest spending increase since World War II.\u201d",
+        "verdict": "mostly-true",
+        "source": "https://www.politifact.com/factchecks/2026/apr/20/democratic-national-committee/trump-defense-budget-ww2/"
+    },
+    {
+        "speaker": "Blake Gendebien",
+        "original_claim": "Milk prices \u201ccurrently are no higher than they were in 1980\u2019s.\u201d",
+        "verdict": "mostly-true",
+        "source": "https://www.politifact.com/factchecks/2026/mar/31/blake-gendebien/milk-prices-consumers-inflation-gallon-1980s/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cMore Americans are working today than at any time in the history of our country.\u201d",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2026/mar/31/donald-trump/more-americans-working-today-employment/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cWe right now have more factories and plants being built in our country than we've ever had before.\u201d",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2026/feb/09/donald-trump/factory-manufacturing-construction-record-high/"
+    },
+    {
+        "speaker": "Gretchen Whitmer",
+        "original_claim": "Under Michigan Gov. Gretchen Whitmer, there are \u201cfewer families living in poverty\u201d than under her predecessor.",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2026/feb/06/gretchen-whitmer/Michigan-poverty-decline-affordability/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "Credit card companies would be \u201cin violation of the law\u201d if they don\u2019t cap interest rates at 10% by Jan. 20.",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2026/jan/12/donald-trump/trump-credit-card-interest-rate-10-percent-law/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "Walmart\u2019s 2025 package of Thanksgiving dinner ingredients shows a \u201c25% reduction in costs for Thanksgiving between (President Joe) Biden and me.\u201d",
+        "verdict": "barely-true",
+        "source": "https://www.politifact.com/factchecks/2025/nov/14/donald-trump/walmart-thanksgiving-grocery-prices-inflation/"
+    },
+    {
+        "speaker": "Scott Bessent",
+        "original_claim": "\"Overall, the inflation since President Trump\u201d took office \u201chas come down.\"",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2025/oct/29/scott-bessent/overall-inflation-decline-trump/"
+    },
+    {
+        "speaker": "X posts",
+        "original_claim": "Thirty percent of U.S. medical residents are international medical graduates, and 10,000 of 43,000 residency spots are filled by H-1B visa holders.",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2025/oct/02/tweets/H-1B-visas-medical-residents-us-100000/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "The U.S. currently has \u201cno inflation.\u201d",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/sep/24/donald-trump/no-inflation-consumer-index-prices/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cGroceries are down. Energy is way down. ... Was $4 and $5 for a gallon of gas.\u201d",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2025/sep/05/donald-trump/prices-energy-groceries-gasoline-inflation/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cThe average American worker has already seen a $500 wage increase this year.\u201d",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2025/sep/05/donald-trump/wage-increase-500-dollars-2025-workers/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "Bureau of Labor Statistics employment numbers \u201cwere rigged\u201d when the agency revised them \u201cdown by almost 900,000 jobs\u201d after the 2024 election.",
+        "verdict": "pants-fire",
+        "source": "https://www.politifact.com/factchecks/2025/aug/05/donald-trump/bls-firing-jobs-revision-election/"
+    },
+    {
+        "speaker": "Ritchie Torres",
+        "original_claim": "\u201cSince Donald Trump's inauguration, we have seen an 11% decline in the value of the dollar, the steepest decline in more than a half a century.\u201d",
+        "verdict": "mostly-true",
+        "source": "https://www.politifact.com/factchecks/2025/jul/25/ritchie-torres/dollar-decline-currency-foreign-exchange/"
+    },
+    {
+        "speaker": "Gavin Newsom",
+        "original_claim": "\u201cCalifornia provides $83.1 billion more than we receive from the federal government. Texas? Receives $71.1 billion more than they provide to the federal government. 71% of the U.S. GDP comes from blue counties.\u201d",
+        "verdict": "mostly-true",
+        "source": "https://www.politifact.com/factchecks/2025/jul/18/gavin-newsom/california-texas-federal-balance-payments-gdp/"
+    },
+    {
+        "speaker": "Kevin Hassett",
+        "original_claim": "A Congressional Budget Office estimate of people who stand to lose insurance from President Donald Trump\u2019s tax and spending law said \u201cabout 5 million \u2026 have other insurance,\u201d so \u201cif they lose one (type of coverage), they're still insured.\u201d",
+        "verdict": "barely-true",
+        "source": "https://www.politifact.com/factchecks/2025/jul/11/kevin-hassett/medicaid-cuts-five-million-double-coverage/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "New York City mayoral candidate Zohran Mamdani is a communist.",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/jun/26/donald-trump/Zohran-Mamdani-democratic-socialist-communist-NYC/"
+    },
+    {
+        "speaker": "Scott Bessent",
+        "original_claim": "\u201cGasoline prices have collapsed under President Trump.\"",
+        "verdict": "barely-true",
+        "source": "https://www.politifact.com/factchecks/2025/may/20/scott-bessent/gasoline-prices-fallen-trump-crude-oil/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "Declining cargo traffic at U.S. ports \u201cmeans we lose less money. \u2026 When you say it's slowed down, that's a good thing.\u201d",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/may/16/donald-trump/cargo-slowdown-ports-economy-impact/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cWe have now close to $10 trillion\u201d in investments. \u201cWe\u2019re talking about essentially two months.\u201d",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/may/08/donald-trump/foreign-corporate-investment-10-trillion/"
+    },
+    {
+        "speaker": "Tim Walz",
+        "original_claim": "\u201cLess than half of Americans have $1,000 in savings.\u201d",
+        "verdict": "barely-true",
+        "source": "https://www.politifact.com/factchecks/2025/apr/16/tim-walz/is-tim-walz-right-americans-have-1000-in-savings/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "In 2024, \u201cChina made $1 trillion off trade with the United States.\u201d",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/apr/11/donald-trump/donald-trump-wrong-china-1-trillion-trade-deficit/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "The U.S. is \u201ctaking in almost $2 billion a day in tariffs.\u201d",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/apr/10/donald-trump/fact-check-trump-said-tariffs-collections-are-almo/"
+    },
+    {
+        "speaker": "Brooke Rollins",
+        "original_claim": "\u201cWe had an agriculture export deficit that increased from zero when President Trump left to $49 billion\u201d under former President Joe Biden.",
+        "verdict": "barely-true",
+        "source": "https://www.politifact.com/factchecks/2025/apr/09/brooke-rollins/ag-secretary-brooke-rollins-misleads-on-trade-defi/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "On enacting country-by-country tariffs April 9.",
+        "verdict": "full-flop",
+        "source": "https://www.politifact.com/factchecks/2025/apr/09/donald-trump/flip-flop-trump-pauses-country-tariffs-90-days/"
+    },
+    {
+        "speaker": "X posts",
+        "original_claim": "Says Kevin Hassett, National Economic Council director, said on April 7, \u201cTrump is considering a 90-day pause in tariffs for all countries except China.\u201d",
+        "verdict": "false",
+        "source": "https://www.politifact.com/factchecks/2025/apr/08/tweets/trump-hassett-tariff-pause-stock-market-rally-x/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cEgg prices came down 50%\u201d",
+        "verdict": "half-true",
+        "source": "https://www.politifact.com/factchecks/2025/apr/04/donald-trump/fact-checking-trumps-statement-about-declining-egg/"
+    },
+    {
+        "speaker": "Cory Booker",
+        "original_claim": "\"The consumer confidence in this country has gone way down.\"",
+        "verdict": "true",
+        "source": "https://www.politifact.com/factchecks/2025/apr/03/cory-booker/has-consumer-confidence-fallen-as-cory-booker-said/"
+    },
+    {
+        "speaker": "Donald Trump",
+        "original_claim": "\u201cWe have automobile plants being built at levels we've never seen \u2026 and they're going up fast.\u201d",
+        "verdict": "barely-true",
+        "source": "https://www.politifact.com/factchecks/2025/mar/28/donald-trump/fact-checking-donald-trump-on-whether-automobile-p/"
+    }
+]
